@@ -19578,7 +19578,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "Tang_nano_1k"
+	(symbol "Tang_nano"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -19604,7 +19604,7 @@
 				)
 			)
 		)
-		(property "Footprint" "uchan:DIP-40_Tang-Nano-1K"
+		(property "Footprint" "uchan:DIP-40_Tang-Nano"
 			(at -2.54 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19637,7 +19637,7 @@
 				)
 			)
 		)
-		(symbol "Tang_nano_1k_0_1"
+		(symbol "Tang_nano_0_1"
 			(rectangle
 				(start 0 2.54)
 				(end 38.1 -50.8)
@@ -19802,7 +19802,7 @@
 				)
 			)
 		)
-		(symbol "Tang_nano_1k_1_1"
+		(symbol "Tang_nano_1_1"
 			(pin bidirectional line
 				(at -2.54 0 0)
 				(length 2.54)
